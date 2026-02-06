@@ -18,7 +18,7 @@ export default function EditorialHero() {
             transition: {
                 delay: i * 0.03,
                 duration: 0.5,
-                ease: 'easeOut',
+                ease: 'easeOut' as const,
             },
         }),
     };

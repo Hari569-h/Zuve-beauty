@@ -1,0 +1,9 @@
+{
+  "devlink": {
+    "host": "https://api.webflow.com",
+    "rootDir": "./components",
+    "siteId": "698597714fd9f91dbcb0737e",
+    "authToken": "ff45f9d45d475fad7cdaecb3cceb1fcdef8175d60d7673e803a4f9e3b0d6b3bd",
+    "cssModules": false
+  }
+}
